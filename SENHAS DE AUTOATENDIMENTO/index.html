@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Autoatendimento Clínica Médica dr* pablo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🏥 CLINÍCA VIDA SALVA </h1>
+    <div id="clock"></div>
+  </header>
+
+  <main>
+    <section id="painel-senhas">
+      <h2>SENHA GERAR
+      <button onclick="gerarSenha('preferencial')">Preferencial</button>
+      <button onclick="gerarSenha('normal')">Normal</button>
+      <button onclick="gerarSenha('virtual')">Virtual</button>
+    </section>
+
+    <section id="fila-section">
+      <h2>Fila de Atendimento</h2>
+      <ul id="fila"></ul>
+    </section>
+
+    <section id="atendimento-section">
+      <h2>Atendimento Atual</h2>
+      <p id="atual">SEM ATENDIMENTO NO MOMENTO</p>
+      <button onclick="chamarProximo()">Chamar Próximo</button>
+    </section>
+
+    <section id="relatorio-section">
+      <h2>Relatório</h2>
+      <p>Tempo Médio de Atendimento (TMA): <span id="tma">0s</span></p>
+      <h3>Últimas Senhas Atendidas:</h3>
+      <ul id="ultimas"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Desenvolvido para fins educacionais | © 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
